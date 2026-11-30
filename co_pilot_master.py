@@ -96,8 +96,8 @@ def main():
     print("\n[1/3] Training Tabular Q-Learning Gating Agent (120 Episodes)...")
     q_rewards = agent.train_q_learning(episodes=120)
 
-    print("[2/3] Training Deep RL (PPO) Gating Policy (15,000 Timesteps)...")
-    agent.train_ppo(total_timesteps=15000)
+    print("[2/3] Training Deep RL (PPO) Gating Policy (25,000 Timesteps)...")
+    agent.train_ppo(total_timesteps=25000)
 
     # Step 4: Evaluate & Compare Against Baselines
     print("[3/3] Evaluating Policies across Test Driving Sequence...")
